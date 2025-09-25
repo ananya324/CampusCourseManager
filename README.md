@@ -117,7 +117,7 @@ The console menu guides you through:
 * **Custom Exceptions:** Handle business rules
 * **Streams & Lambdas:** Filter, list, compute GPA
 
----
+
 
 ## 🌟 Future Enhancements
 
@@ -127,13 +127,4 @@ The console menu guides you through:
 * GUI with JavaFX or Swing
 * Analytics reports and GPA summaries
 
----
-
-## 🤝 Contributing
-
-1. Fork this repo
-2. Create a branch: `git checkout -b feature/YourFeature`
-3. Commit changes: `git commit -m "Add feature"`
-4. Push: `git push origin feature/YourFeature`
-5. Open a Pull Request
 
