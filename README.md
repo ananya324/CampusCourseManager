@@ -2,10 +2,10 @@
 
 ## Overview
 
-**Campus Course & Records Manager (CCRM)** is a **Java console application** that helps manage academic operations on campus.
-Think of it as your mini university portal—managing students, instructors, courses, enrollments, and grades, all through a clean **OOP-driven design**.
+**Campus Course & Records Manager (CCRM)** is a **Java console application** for managing academic operations on campus.
+It’s like a mini university portal, letting you manage **students, instructors, courses, enrollments, and grades**, all with a clean **OOP-driven design**.
 
-This project showcases:
+This project demonstrates:
 
 * Object-Oriented Programming (Abstraction, Inheritance, Polymorphism)
 * Design Patterns (Singleton, Builder)
@@ -17,13 +17,13 @@ This project showcases:
 
 ## 🚀 Features
 
-* **Student Management:** Add, list, and manage students
+* **Student Management:** Add, list, and manage student data
 * **Instructor Management:** Add and list instructors
 * **Course Management:** Create courses and assign instructors
 * **Enrollment:** Enroll or unenroll students in courses
 * **Grades:** Assign grades and calculate GPA
 * **Reports:** Generate transcripts and course summaries
-* **Future-ready:** Backup & persistence using CSV/JSON (planned)
+* **Future-ready:** Backup & persistence via CSV/JSON (planned)
 
 ---
 
@@ -48,10 +48,11 @@ CourseRegistrationCCRM/
 
 ## ⚡ Installation & Setup
 
-1. **Clone this repo:**
+1. **Clone this repository:**
 
+```bash
 git clone https://github.com/ananya324/CampusCourseManager.git
-
+```
 
 2. **Open in IntelliJ IDEA:**
    `File → Open → select the project folder`
@@ -60,7 +61,7 @@ git clone https://github.com/ananya324/CampusCourseManager.git
    `Build → Build Project` (or Ctrl+F9)
 
 4. **Run the application:**
-   Run `edu.ccrm.cli.Main` to launch the console menu
+   Launch `edu.ccrm.cli.Main` to start the console menu
 
 ---
 
@@ -68,11 +69,11 @@ git clone https://github.com/ananya324/CampusCourseManager.git
 
 The console menu guides you through:
 
-1. **Add students or instructors**
-2. **Create courses** and assign instructors
-3. **Enroll students in courses**
-4. **Assign grades** after course completion
-5. **Generate reports** like transcripts or course summaries
+1. Adding **students** or **instructors**
+2. Creating **courses** and assigning instructors
+3. Enrolling students in courses
+4. Assigning **grades** after course completion
+5. Generating reports like **transcripts** or course summaries
 
 **Tips:**
 
@@ -95,8 +96,8 @@ The console menu guides you through:
 
 ### Service (`edu.ccrm.service`)
 
-* `StudentService` – CRUD for students
-* `CourseService` – CRUD for courses
+* `StudentService` – CRUD operations for students
+* `CourseService` – CRUD operations for courses
 * `EnrollmentService` – Handles enrollments, grades, and credit rules
 
 ### CLI (`edu.ccrm.cli`)
@@ -110,21 +111,20 @@ The console menu guides you through:
 
 ---
 
-## 🛠️ Design Patterns
+## 🛠️ Design Patterns & Techniques
 
-* **Singleton:** Central registry (planned)
-* **Builder:** Build courses and transcripts
-* **Custom Exceptions:** Handle business rules
-* **Streams & Lambdas:** Filter, list, compute GPA
+* **Singleton:** Central registry (planned extension)
+* **Builder:** For constructing courses and transcripts
+* **Custom Exceptions:** Handle business rule violations
+* **Streams & Lambdas:** Filter, list, and compute GPA
 
-
+---
 
 ## 🌟 Future Enhancements
 
 * Persistent CSV/JSON storage
-* Backup & Restore functionality
+* Backup & restore functionality
 * User authentication (Student / Instructor / Admin roles)
 * GUI with JavaFX or Swing
 * Analytics reports and GPA summaries
-
 
