@@ -50,7 +50,7 @@ CourseRegistrationCCRM/
 
 1. **Clone this repo:**
 
-git clone https://github.com/<your-username>/CourseRegistrationCCRM.git
+git clone https://github.com/ananya324/CampusCourseManager.git
 
 
 2. **Open in IntelliJ IDEA:**
